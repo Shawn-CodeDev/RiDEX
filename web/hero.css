@@ -22,9 +22,19 @@
 .authors span{white-space:nowrap}.hero sup{color:#c5dbc2}
 .affiliations{display:flex;flex-wrap:wrap;justify-content:center;gap:5px 18px;max-width:920px;margin:0 auto;color:#d5ddd4;font-size:10px;line-height:1.7}
 .correspondence{font-size:9px;color:#cbd4ca;margin:8px 0 0}
-.hero-bottom{position:absolute;left:0;right:0;bottom:34px;display:flex;justify-content:center;z-index:1}
+.affiliation-logos{display:grid;grid-template-columns:1.2fr .8fr 1.2fr .8fr;align-items:center;gap:22px;width:min(680px,100%);margin:25px auto 0;padding:0;list-style:none}
+.affiliation-logos li{display:flex;justify-content:center;align-items:center;min-width:0}
+.affiliation-logos img{width:auto;height:auto;max-width:100%;max-height:33px;object-fit:contain;filter:drop-shadow(0 1px 4px #0009)}
+.affiliation-logos .li-auto-logo{max-width:124px;width:100%;filter:brightness(0) invert(1) drop-shadow(0 1px 4px #0009)}
+.affiliation-logos .tongyi-logo{gap:8px;font-size:15px;font-weight:620;white-space:nowrap}
+.affiliation-logos .tongyi-logo img{width:28px;height:28px}
+.hero-bottom{position:absolute;left:0;right:0;bottom:34px;display:flex;justify-content:center;gap:10px;z-index:1}
 .hero-button{display:inline-flex;align-items:center;justify-content:center;gap:27px;font-size:12px;font-weight:600;min-height:44px;padding:12px 22px;background:#c5dbc2;color:#172019;border-radius:30px;transition:background .2s,transform .2s}
 .hero-button:hover{background:#e0eadc;transform:translateY(-2px)}.hero-button:active{transform:scale(.98)}
+.hero-stars{gap:12px;padding-inline:15px;border:1px solid #acb8aa75;background:#101512d9;color:#eef4ec}
+.hero-stars:hover{background:#273128;color:#fff}
+.star-metric{display:inline-flex;align-items:center;gap:5px;padding-left:10px;border-left:1px solid #84918570;font-variant-numeric:tabular-nums}
+.star-metric svg{width:15px;height:15px;color:#dce9d8}
 .hero :focus-visible,.site-header:not(.is-scrolled) :focus-visible{outline-color:#c5dbc2}
 @media(min-height:950px) and (min-width:1000px){.hero-content{padding-top:125px;padding-bottom:140px}.hero h1{font-size:108px}}
 @media(max-width:1000px){
@@ -43,7 +53,11 @@
   .hero h1{font-size:82px}.hero-tagline{font-size:21px;margin:7px 0 14px}
   .paper-title{font-size:12px;line-height:1.7;margin-bottom:20px}.authors{font-size:11px;gap:5px 13px;line-height:1.7;margin-bottom:15px}
   .affiliations{font-size:9px;gap:5px 11px;line-height:1.8}.correspondence{font-size:9px;margin-top:10px}
+  .affiliation-logos{grid-template-columns:1fr 1fr;width:min(350px,100%);margin-top:20px;gap:12px 20px}
+  .affiliation-logos img{max-height:27px}.affiliation-logos .li-auto-logo{max-width:98px}
+  .affiliation-logos .tongyi-logo{font-size:13px}.affiliation-logos .tongyi-logo img{width:23px;height:23px}
   .hero-bottom{bottom:24px}.hero-button{min-height:43px;font-size:11px;padding-inline:23px;gap:24px}
+  .hero-button.hero-stars{padding-inline:13px;gap:10px}
   .hero-shade{background:linear-gradient(180deg,#10151228 0%,#10151200 40%,#10151200 66%,#10151278 100%)}
 }
 @media(max-width:360px){.hero{min-height:890px}.hero-content{padding-top:104px}.hero h1{font-size:72px}.hero-tagline{font-size:19px}.paper-title{font-size:11px}.authors{font-size:10px;gap:5px 11px}.affiliations{font-size:8px}}

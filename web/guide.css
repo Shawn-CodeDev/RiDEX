@@ -1,0 +1,23 @@
+.guide{border-top:1px solid var(--line)}
+.guide .section-heading{margin-bottom:20px}
+.guide-nav{display:flex;flex-wrap:wrap;gap:6px 21px;margin-bottom:28px}
+.guide-nav a{display:inline-flex;align-items:center;min-height:36px;font-size:14px;color:var(--accent)}
+.guide-nav a:hover,.guide-content p a:hover{text-decoration:underline;text-underline-offset:4px}
+.guide-step{display:grid;grid-template-columns:minmax(155px,1fr) minmax(0,4fr);gap:26px;padding:26px 0;border-top:1px solid var(--line);scroll-margin-top:10px}
+.guide-step h3{font-size:19px;line-height:1.35}
+.guide-content{min-width:0;max-width:920px;color:#c6cec4}
+.guide-content p{margin:0 0 14px;line-height:1.65}
+.guide-content p:last-child{margin-bottom:0}
+.guide-content p a{color:var(--accent);text-decoration:underline;text-decoration-color:#78917a;text-underline-offset:4px}
+.guide-content p code{padding:.1em .3em;border-radius:3px;background:var(--soft);color:var(--ink);font-size:.9em;overflow-wrap:anywhere}
+.guide-code{margin:0 0 14px;border:1px solid var(--line);border-radius:6px;background:#171d18}
+.guide-code:last-child{margin-bottom:0}
+.guide-code pre{padding:14px 16px;border-radius:0;background:transparent;color:#e1e9df;font-size:13px;line-height:1.7;tab-size:2}
+.guide-code-toolbar{display:flex;justify-content:space-between;align-items:center;min-height:36px;padding:3px 7px 3px 16px;border-bottom:1px solid var(--line);color:var(--muted);font-size:13px}
+.copy-command{padding:4px 9px;border:1px solid transparent;border-radius:4px;background:transparent;color:var(--accent);font-size:13px}
+.copy-command:hover{background:#252f26;border-color:#49584b}
+@media(max-width:680px){
+  .guide-step{grid-template-columns:minmax(0,1fr);gap:12px;padding-block:22px}
+  .guide-nav{gap:0 14px;margin-bottom:18px}
+  .guide-code pre{font-size:12px;padding-inline:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+}

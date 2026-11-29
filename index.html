@@ -17,20 +17,22 @@
   <link rel="preload" as="image" href="assets/hero-art.webp">
   <link rel="preload" as="font" type="font/ttf" href="assets/fonts/PlayfairDisplay-Italic.ttf" crossorigin>
   <link rel="stylesheet" href="web/styles.css?v=gallery2">
-  <link rel="stylesheet" href="web/hero.css">
+  <link rel="stylesheet" href="web/hero.css?v=affiliations1">
+  <link rel="stylesheet" href="web/guide.css">
   <link rel="stylesheet" href="web/gallery-sphere.css?v=gallery3">
   <script src="assets/examples.js?v=5" defer></script>
   <script type="module" src="web/script.js?v=gallery2"></script>
   <script src="web/navigation.js" defer></script>
+  <script src="web/project-details.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#results">Skip to results</a>
   <header class="site-header" id="site-header">
     <a class="wordmark" href="#top" aria-label="RiDEx home">RiDEx<span aria-hidden="true">.</span></a>
-    <nav class="desktop-nav" aria-label="Main navigation"><a href="#top" aria-current="location">Overview</a><a href="#abstract">Abstract</a><a href="#results">Results</a><a href="#comparisons">Generations</a></nav>
+    <nav class="desktop-nav" aria-label="Main navigation"><a href="#top" aria-current="location">Overview</a><a href="#abstract">Abstract</a><a href="#results">Results</a><a href="#comparisons">Generations</a><a href="#guide">Guide</a></nav>
     <a class="repo-link" href="https://github.com/Shawn-CodeDev/RiDEX" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
     <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" title="Open navigation" aria-expanded="false" aria-controls="mobile-nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path class="menu-lines" d="M4 8h16M4 16h16"/><path class="menu-cross" d="m6 6 12 12M18 6 6 18"/></svg></button>
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden><a href="#top">Overview</a><a href="#abstract">Abstract</a><a href="#results">Results</a><a href="#comparisons">Generations</a><a href="https://github.com/Shawn-CodeDev/RiDEX" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden><a href="#top">Overview</a><a href="#abstract">Abstract</a><a href="#results">Results</a><a href="#comparisons">Generations</a><a href="#guide">Guide</a><a href="https://github.com/Shawn-CodeDev/RiDEX" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav>
   </header>
   <main>
     <section class="hero" id="top" aria-labelledby="hero-title">
@@ -44,9 +46,24 @@
           <p class="authors"><span>Song Yan<sup>1</sup></span><span>Chenfeng Wang<sup>1,2</sup></span><span>Wei Zhai<sup>1,†</sup></span><span>Xingchen Wang<sup>1</sup></span><span>Tao Zhang<sup>3</sup></span><span>Yawen Shao<sup>1,4</sup></span><span>Shi Pan<sup>5</sup></span><span>Min Li<sup>5,†</sup></span><span>Zheng-Jun Zha<sup>1</sup></span></p>
           <p class="affiliations"><span><sup>1</sup>University of Science and Technology of China</span><span><sup>2</sup>Li Auto Inc.</span><span><sup>3</sup>Huazhong University of Science and Technology</span><span><sup>4</sup>Tongyi Lab</span><span><sup>5</sup>Xi'an High-tech Research Institute</span></p>
           <p class="correspondence">† Corresponding authors</p>
+          <ul class="affiliation-logos" aria-label="Institution logos">
+            <li><img src="assets/affiliations/ustc.png" alt="University of Science and Technology of China" width="470" height="90"></li>
+            <li><img class="li-auto-logo" src="assets/affiliations/li-auto.svg" alt="Li Auto Inc." width="130" height="20"></li>
+            <li><img src="assets/affiliations/hust.png" alt="Huazhong University of Science and Technology" width="417" height="90"></li>
+            <li class="tongyi-logo"><img src="assets/affiliations/tongyi.png" alt="Tongyi Lab" width="512" height="512"><span aria-hidden="true">Tongyi Lab</span></li>
+          </ul>
         </div>
       </div>
-      <div class="hero-bottom"><a class="hero-button" href="https://arxiv.org/abs/2611.22052" target="_blank" rel="noopener noreferrer">Read paper <span aria-hidden="true">↗</span></a></div>
+      <div class="hero-bottom">
+        <a class="hero-button" href="https://arxiv.org/abs/2611.22052" target="_blank" rel="noopener noreferrer">Read paper <span aria-hidden="true">↗</span></a>
+        <a class="hero-button hero-stars" href="https://github.com/Shawn-CodeDev/RiDEX" target="_blank" rel="noopener noreferrer">
+          GitHub
+          <span class="star-metric" title="Last verified GitHub star count">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-2.9-5.6 2.9 1.1-6.2L3 9.6l6.2-.9L12 3Z"/></svg>
+            <span id="github-star-count">26</span><span class="sr-only">stars</span>
+          </span>
+        </a>
+      </div>
     </section>
     <section class="abstract section" id="abstract" aria-labelledby="abstract-title">
       <p class="eyebrow">01 / Abstract</p>
@@ -85,6 +102,59 @@
         </div>
       </section>
       <noscript><p>Enable JavaScript to switch examples. <a href="assets/comparison_manifest.json">View the image manifest</a>.</p></noscript>
+    </section>
+    <section class="guide section" id="guide" aria-labelledby="guide-title">
+      <div class="section-heading"><h2 id="guide-title">Training guide</h2><a class="text-link" href="https://github.com/Shawn-CodeDev/RiDEX#environment-setup">GitHub README</a></div>
+      <nav class="guide-nav" aria-label="Training guide sections">
+        <a href="#environment-setup">Environment</a><a href="#reward-preparation">Reward</a><a href="#training">Training</a><a href="#evaluation">Evaluation</a>
+      </nav>
+      <article class="guide-step" id="environment-setup" aria-labelledby="environment-title">
+        <h3 id="environment-title">Environment Setup</h3>
+        <div class="guide-content">
+          <p>The released trainer builds on <a href="https://github.com/yifan123/flow_grpo">Flow-GRPO</a> and uses the <a href="https://github.com/NVlabs/DiffusionNFT">DiffusionNFT</a> objective. Use an isolated Python 3.12 environment on a shared filesystem. The command below installs the CUDA 12.6 wheels; choose a <a href="https://pytorch.org/get-started/previous-versions/">PyTorch wheel index</a> compatible with your driver.</p>
+          <div class="guide-code"><pre><code>git clone https://github.com/Shawn-CodeDev/RiDEX.git
+cd RiDEX/training/hpsv2
+
+conda create -n ridex python=3.12 pip
+conda activate ridex
+python -m pip install torch==2.12.0 torchvision==0.27.0 --index-url https://download.pytorch.org/whl/cu126
+python -m pip install -r requirements-train.txt
+python -m pip check</code></pre></div>
+        </div>
+      </article>
+      <article class="guide-step" id="reward-preparation" aria-labelledby="reward-title">
+        <h3 id="reward-title">Reward Preparation</h3>
+        <div class="guide-content">
+          <p>Both released profiles use <strong>HPSv2.1</strong>. The requirements install <code>hpsv2==1.2.0</code>. Download the SD3.5 Medium backbone and both reward checkpoints to storage visible from all training and scoring nodes. Accept the SD3.5 Medium model terms on Hugging Face before downloading it.</p>
+          <div class="guide-code"><pre><code>export ASSET_ROOT=/shared/path/to/ridex-assets
+hf auth login
+hf download stabilityai/stable-diffusion-3.5-medium --local-dir "$ASSET_ROOT/sd3.5-medium"
+hf download laion/CLIP-ViT-H-14-laion2B-s32B-b79K open_clip_pytorch_model.bin \
+  --local-dir "$ASSET_ROOT/reward_models/CLIP-ViT-H-14-laion2B-s32B-b79K"
+hf download xswu/HPSv2 HPS_v2.1_compressed.pt \
+  --local-dir "$ASSET_ROOT/reward_models/HPSv2"</code></pre></div>
+          <p>Provide UTF-8 <code>train.txt</code> and <code>test.txt</code> prompt splits, one prompt per line. Use at least 48 training prompts to run both profiles. Weights and prompt splits are not bundled.</p>
+        </div>
+      </article>
+      <article class="guide-step" id="training" aria-labelledby="guide-training-title">
+        <h3 id="guide-training-title">Training</h3>
+        <div class="guide-content">
+          <p>From <code>training/hpsv2</code>, copy the site template and set the Python path, shared asset paths (<code>SD3_MODEL</code>, <code>REWARD_MODEL_ROOT</code>, and <code>PROMPT_DATASET</code>), Slurm partitions, and <code>H200_GRES_TYPE</code>. The launcher uses <code>torchrun</code> with <strong>16 H200s</strong> (two nodes of eight by default). It starts a one-GPU reward service unless <code>HPSV2_REWARD_URLS</code> points to an existing compatible service. For experiment logging, authenticate with <code>wandb login</code> or set <code>WANDB_MODE=offline</code> or <code>disabled</code>.</p>
+          <div class="guide-code"><pre><code>cp site.env.example site.env
+bash submit.sh --dry-run ridex
+bash submit.sh --dry-run diffusionnft</code></pre></div>
+          <p>After configuring <code>site.env</code>, submit the desired profile:</p>
+          <div class="guide-code"><pre><code>bash submit.sh --submit ridex
+bash submit.sh --submit diffusionnft</code></pre></div>
+          <p>Add <code>--stop-after-updates 1</code> to run one complete training epoch at the selected budget. See the <a href="https://github.com/Shawn-CodeDev/RiDEX/tree/main/training/hpsv2">training guide</a> for service setup and checkpoint continuation.</p>
+        </div>
+      </article>
+      <article class="guide-step" id="evaluation" aria-labelledby="evaluation-title">
+        <h3 id="evaluation-title">Evaluation</h3>
+        <div class="guide-content">
+          <p>Both profiles evaluate the raw LoRA weights every <strong>10 completed updates</strong> on <code>test.txt</code>, using fixed seeds, <strong>40 Euler steps</strong>, and <strong>CFG 4.5</strong>. Evaluation is part of the training job; no separate launch is needed. The run directory contains <code>eval_&lt;update&gt;.json</code>, <code>metrics.jsonl</code>, and the LoRA checkpoints. The displayed HPSv2 score is cosine &times;100; the raw cosine is logged separately.</p>
+        </div>
+      </article>
     </section>
     <section class="citation section" id="citation" aria-labelledby="citation-title">
       <div class="citation-heading"><h2 id="citation-title">Citation</h2><button class="text-link" type="button" id="copy-citation">Copy BibTeX <span aria-hidden="true">⧉</span></button></div>
