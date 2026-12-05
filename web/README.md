@@ -12,6 +12,7 @@ GitHub Pages serves the repository root at <https://gary.ac.cn/RiDEX/>. The entr
 | [assets/fonts/](../assets/fonts/) | Self-hosted fonts and their OFL notices |
 | [assets/affiliations/](../assets/affiliations/) | Hero institution marks and their sources |
 | [assets/globe/](../assets/globe/) | Native-aspect 384-pixel gallery textures; full-resolution images remain unchanged |
+| [web/hero-swarm.js](hero-swarm.js) | Four-cursor hero intro; runs once per tab and can be skipped or replayed |
 | [web/gallery-sphere.js](gallery-sphere.js) | Three.js collage sphere, mouse/touch rotation, focus animation and image selection |
 | [web/image-viewer.js](image-viewer.js) | Full-resolution model comparison with decoded image transitions and load-error handling |
 | [web/vendor/](vendor/) | Self-hosted Three.js 0.180.0 and OrbitControls; license in `licenses/threejs.txt` |
@@ -29,6 +30,12 @@ requests. Rotation pauses while dragging or viewing a full-resolution image;
 off-screen and hidden-tab rendering stops. Reduced-motion preferences disable
 automatic rotation, inertial drag and viewer transitions. The native example selector and image viewer remain usable
 when WebGL is unavailable. No external CDN is needed.
+
+The hero intro is an original implementation inspired by
+[Swarm Cursors](https://github.com/DhvanilPatel/swarm-cursors). It leaves in-page
+links and the reduced-motion view unchanged. In a compute-node allocation,
+`python web/tests/hero_swarm.py` checks autoplay, replay, interruptions and
+desktop/touch layout.
 
 Keep the Training guide in `index.html` in sync with Environment Setup through
 Evaluation in the root README. In a compute-node allocation,

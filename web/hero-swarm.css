@@ -1,0 +1,9 @@
+.hero-swarm-canvas{position:absolute;inset:0;z-index:3;display:block;width:100%;height:100%;pointer-events:none}
+.hero-swarm-toggle{position:absolute;z-index:4;right:4%;bottom:36px;border-color:#b5cbb96b;background:#101512d9;color:#edf4eb;transition:background .2s,border-color .2s}
+.hero-swarm-toggle svg{width:19px;height:19px}
+.hero-swarm-toggle:hover{border-color:#a5b9a6;background:#25352a}
+.hero-swarm-toggle[hidden],.swarm-skip-icon,.hero[data-swarm="playing"] .swarm-replay-icon{display:none}
+.hero[data-swarm="playing"] .swarm-skip-icon{display:initial}
+@media(max-width:767px){.hero-swarm-toggle{right:5%;bottom:82px;width:44px;height:44px}}
+@media(max-width:767px) and (max-height:730px){.hero-swarm-toggle{top:70px;bottom:auto}}
+@media(prefers-reduced-motion:reduce){.hero-swarm-toggle,.hero-swarm-canvas{display:none!important}}

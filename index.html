@@ -18,12 +18,14 @@
   <link rel="preload" as="font" type="font/ttf" href="assets/fonts/PlayfairDisplay-Italic.ttf" crossorigin>
   <link rel="stylesheet" href="web/styles.css?v=gallery2">
   <link rel="stylesheet" href="web/hero.css?v=affiliations1">
+  <link rel="stylesheet" href="web/hero-swarm.css">
   <link rel="stylesheet" href="web/guide.css">
   <link rel="stylesheet" href="web/gallery-sphere.css?v=gallery3">
   <script src="assets/examples.js?v=5" defer></script>
   <script type="module" src="web/script.js?v=gallery2"></script>
   <script src="web/navigation.js" defer></script>
   <script src="web/project-details.js" defer></script>
+  <script type="module" src="web/hero-swarm.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#results">Skip to results</a>
@@ -64,6 +66,12 @@
           </span>
         </a>
       </div>
+      <button class="icon-button hero-swarm-toggle" id="hero-swarm-toggle" type="button" aria-label="Replay cursor intro" title="Replay cursor intro" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path class="swarm-replay-icon" d="M4 11a8 8 0 1 1 2.4 6.7M4 4v7h7"/>
+          <path class="swarm-skip-icon" d="m6 5 9 7-9 7V5Zm12 0v14"/>
+        </svg>
+      </button>
     </section>
     <section class="abstract section" id="abstract" aria-labelledby="abstract-title">
       <p class="eyebrow">01 / Abstract</p>
