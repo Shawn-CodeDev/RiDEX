@@ -23,7 +23,7 @@
 ## 📢 News
 
 - **[Upcoming]** 🚀 Training and inference code for PickScore, GenEval, and OCR; training and inference support for Wan T2V.
-- **[2026-12-11]** Released [FLUX.1-dev + HPSv2.1 training and evaluation](training/flux_hpsv2/) for RiDEx and a matched DiffusionNFT baseline, with 1,152 images per epoch.
+- **[2026-12-11]** Released [FLUX.1-dev code](training/flux_hpsv2/).
 - **[2026-11-24]** 💻 Released [HPSv2 training and evaluation code](training/hpsv2/) for RiDEx and DiffusionNFT.
 - **[2026-11-17]** 📄 Submitted the RiDEx preprint to [arXiv](https://arxiv.org/abs/2611.22052).
 
