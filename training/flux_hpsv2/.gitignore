@@ -1,0 +1,15 @@
+.env
+site.env
+configs/scorer.json
+configs/endpoints.json
+data/
+runs/
+logs/
+wandb/
+__pycache__/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+*.pt
+*.safetensors

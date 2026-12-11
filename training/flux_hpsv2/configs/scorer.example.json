@@ -1,0 +1,7 @@
+{
+  "hpsv2": {
+    "openclip_checkpoint": "/path/to/open_clip_pytorch_model.bin",
+    "hps_checkpoint": "/path/to/HPS_v2.1_compressed.pt",
+    "version": "HPSv2.1"
+  }
+}

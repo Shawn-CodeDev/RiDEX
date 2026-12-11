@@ -1,0 +1,15 @@
+{
+  "reward": "hpsv2",
+  "dataset": "data/hpsv2",
+  "method": "ridex",
+  "prompts_per_epoch": 32,
+  "clean_per_prompt": 32,
+  "centers_per_prompt": 2,
+  "action_step": 8,
+  "action_radius": 0.005,
+  "learning_rate": 0.0003,
+  "local_update_ratio": 0.1,
+  "epochs": 500,
+  "save_freq": 10,
+  "eval_freq": 10
+}

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ridex-flux-hpsv2"
+version = "0.1.0"
+description = "Reward-informed directional exploration on FLUX.1-dev with HPSv2.1"
+requires-python = ">=3.12"
+dynamic = ["dependencies"]
+
+[tool.setuptools]
+license-files = ["LICENSE", "Apache-2.0.txt", "THIRD_PARTY_NOTICES.md"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["ridex_flux*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
